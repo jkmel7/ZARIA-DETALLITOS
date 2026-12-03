@@ -1,0 +1,1137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ZARIA · Regalos que cuentan historias · Puno</title>
+<meta name="description" content="ZARIA: cajas de regalo personalizadas, flores eternas de limpiapipas, joyería y regalos temáticos en Puno, Perú.">
+<meta name="theme-color" content="#F3E8DC">
+<link rel="icon" href="img/logo-z.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+/* =====================================================================
+   ESTILOS · Colores de marca (puedes cambiarlos aquí)
+   ===================================================================== */
+:root{
+  --rosa:        #E3B5B5;   /* rosa empolvado */
+  --rosa-suave:  #F3DCDA;
+  --rosa-fuerte: #B5707C;   /* acentos de texto */
+  --beige:       #F3E8DC;   /* beige cálido */
+  --crema:       #FFFBF6;   /* blanco crema */
+  --marron:      #6B4A42;   /* marrón suave (texto y botones) */
+  --marron-claro:#8F7268;
+  --dorado:      #B98F5B;   /* dorado discreto */
+  --linea:       rgba(107,74,66,.14);
+  --sombra:      0 18px 40px -18px rgba(107,74,66,.35);
+  --radio:       22px;
+  --serif:'Cormorant Garamond',Georgia,'Times New Roman',serif;
+  --sans:'Jost','Segoe UI',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:var(--sans);font-weight:400;color:var(--marron);background:var(--crema);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:0;background:none;color:inherit}
+:focus-visible{outline:2px solid var(--dorado);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+section{padding:clamp(64px,9vw,110px) 0}
+
+/* ---------- Tipografía ---------- */
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.1;letter-spacing:.2px}
+.eyebrow{font-size:.74rem;letter-spacing:.28em;text-transform:uppercase;color:var(--dorado);font-weight:500;display:inline-flex;align-items:center;gap:12px}
+.eyebrow::before{content:"";width:34px;height:1px;background:var(--dorado)}
+.sec-title{font-size:clamp(2.1rem,4.6vw,3.4rem);margin:14px 0 14px}
+.sec-title em{font-style:italic;color:var(--rosa-fuerte)}
+.sec-lead{max-width:560px;color:var(--marron-claro);font-size:1.02rem}
+.center{text-align:center}.center .sec-lead{margin-inline:auto}.center .eyebrow::after{content:"";width:34px;height:1px;background:var(--dorado)}
+
+/* ---------- Botones ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 30px;border-radius:999px;font-weight:500;font-size:.92rem;letter-spacing:.04em;transition:transform .3s,box-shadow .3s,background .3s,color .3s;white-space:nowrap}
+.btn-primary{background:var(--marron);color:var(--crema);box-shadow:0 10px 24px -10px rgba(107,74,66,.6)}
+.btn-primary:hover{transform:translateY(-2px);background:#573a33}
+.btn-ghost{border:1px solid var(--marron);color:var(--marron)}
+.btn-ghost:hover{background:var(--marron);color:var(--crema)}
+.btn-wa{background:#2f7d5b;color:#fff;box-shadow:0 10px 24px -10px rgba(47,125,91,.6)}
+.btn-wa:hover{transform:translateY(-2px);background:#26694c}
+.btn-sm{padding:10px 20px;font-size:.84rem}
+.btn svg{width:18px;height:18px;flex:none}
+
+/* ---------- Encabezado ---------- */
+header{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .35s,box-shadow .35s,padding .35s;padding:16px 0}
+header.scrolled{background:rgba(255,251,246,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 1px 0 var(--linea);padding:9px 0}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand img{height:46px;width:auto;transition:height .35s}
+header.scrolled .brand img{height:38px}
+.brand b{font-family:var(--serif);font-weight:600;font-size:1.7rem;letter-spacing:.22em;color:#9B3A55;line-height:1}
+.menu{display:flex;align-items:center;gap:34px;list-style:none}
+.menu a{font-size:.86rem;letter-spacing:.08em;text-transform:uppercase;position:relative;padding:6px 0}
+.menu a.btn{padding:11px 24px;font-size:.8rem;color:var(--crema)}
+.menu a:not(.btn)::after{content:"";position:absolute;left:0;bottom:0;height:1px;width:0;background:var(--dorado);transition:width .3s}
+.menu a:not(.btn):hover::after,.menu a.active::after{width:100%}
+.burger{display:none;width:44px;height:44px;border-radius:50%;align-items:center;justify-content:center;flex-direction:column;gap:5px;background:rgba(243,232,220,.9)}
+.burger span{display:block;width:20px;height:1.5px;background:var(--marron);transition:transform .3s,opacity .3s}
+.burger.open span:nth-child(1){transform:translateY(6.5px) rotate(45deg)}
+.burger.open span:nth-child(2){opacity:0}
+.burger.open span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg)}
+
+/* ---------- Inicio ---------- */
+.hero{min-height:100vh;display:flex;align-items:center;padding:130px 0 70px;position:relative;
+  background:radial-gradient(900px 500px at 85% 20%,var(--rosa-suave),transparent 65%),radial-gradient(700px 500px at 0% 100%,var(--beige),transparent 70%),var(--crema)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(30px,6vw,80px);align-items:center}
+.hero h1{font-size:clamp(2.9rem,7vw,5.6rem);margin:20px 0 22px}
+.hero h1 em{font-style:italic;color:var(--rosa-fuerte)}
+.hero p.lead{font-size:1.1rem;color:var(--marron-claro);max-width:480px;margin-bottom:34px}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap}
+.hero-visual{position:relative;justify-self:center;width:min(430px,100%)}
+.arch{border-radius:999px 999px 28px 28px;overflow:hidden;aspect-ratio:3/4.1;box-shadow:var(--sombra);border:8px solid #fff;background:var(--beige)}
+.arch img{width:100%;height:100%;object-fit:cover;animation:slow 18s ease-in-out infinite alternate}
+@keyframes slow{to{transform:scale(1.07)}}
+.float-card{position:absolute;background:#fff;border-radius:18px;padding:12px 16px;box-shadow:var(--sombra);display:flex;align-items:center;gap:12px;font-size:.82rem;animation:bob 6s ease-in-out infinite}
+.float-card i{font-style:normal;font-size:1.4rem}
+.float-card small{display:block;color:var(--marron-claro);font-size:.72rem}
+.fc1{left:-36px;bottom:90px}
+.fc2{right:-26px;top:70px;animation-delay:-3s}
+@keyframes bob{50%{transform:translateY(-9px)}}
+.sparkle{position:absolute;color:var(--dorado);font-size:1.6rem;animation:tw 3.5s ease-in-out infinite}
+.sp1{top:-10px;left:12%}.sp2{bottom:30px;right:-6px;animation-delay:-1.5s;font-size:1.1rem}
+@keyframes tw{50%{opacity:.25;transform:scale(.8) rotate(20deg)}}
+
+/* ---------- Presentación ---------- */
+.intro{background:var(--beige);padding:60px 0}
+.intro-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr 1fr;gap:34px;align-items:start}
+.intro h2{font-size:clamp(1.7rem,3vw,2.3rem)}
+.intro h2 em{color:var(--rosa-fuerte)}
+.feat b{font-family:var(--serif);font-weight:500;font-size:1.25rem;display:block;margin:6px 0 4px}
+.feat p{font-size:.9rem;color:var(--marron-claro)}
+.feat .ic{width:44px;height:44px;border-radius:50%;background:var(--crema);display:grid;place-items:center;color:var(--dorado);font-size:1.2rem}
+
+/* ---------- Catálogo ---------- */
+.filters{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:34px 0 44px}
+.chip{padding:10px 22px;border-radius:999px;border:1px solid var(--linea);font-size:.88rem;background:#fff;transition:.25s}
+.chip:hover{border-color:var(--dorado)}
+.chip.on{background:var(--marron);color:var(--crema);border-color:var(--marron)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:28px}
+.card{background:#fff;border-radius:var(--radio);overflow:hidden;box-shadow:0 2px 0 var(--linea);display:flex;flex-direction:column;transition:transform .4s,box-shadow .4s;animation:pop .5s both}
+@keyframes pop{from{opacity:0;transform:translateY(16px)}}
+.card:hover{transform:translateY(-6px);box-shadow:var(--sombra)}
+.card .ph{position:relative;aspect-ratio:1/1;overflow:hidden;background:var(--beige);cursor:pointer}
+.card .ph img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.card:hover .ph img{transform:scale(1.06)}
+.tag{position:absolute;top:14px;left:14px;background:rgba(255,251,246,.92);padding:5px 13px;border-radius:999px;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--marron)}
+.card .body{padding:22px 22px 24px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card h3{font-size:1.55rem}
+.card p{font-size:.92rem;color:var(--marron-claro);flex:1}
+.price{font-family:var(--serif);font-size:1.5rem;color:var(--rosa-fuerte);font-weight:600}
+.price small{display:block;font-family:var(--sans);font-size:.68rem;color:var(--marron-claro);font-weight:400;letter-spacing:.04em}
+.card .row{display:flex;gap:10px;margin-top:8px;align-items:flex-end;justify-content:space-between;flex-wrap:wrap}
+.empty{grid-column:1/-1;text-align:center;color:var(--marron-claro);padding:40px}
+
+/* ---------- Experiencia QR ---------- */
+.qr{background:linear-gradient(180deg,var(--crema),var(--rosa-suave))}
+.qr-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(30px,6vw,70px);align-items:center}
+.qr-img{border-radius:var(--radio);overflow:hidden;box-shadow:var(--sombra);border:8px solid #fff}
+.steps{list-style:none;margin:26px 0 30px;display:grid;gap:16px;counter-reset:s}
+.steps li{display:flex;gap:16px;align-items:flex-start;counter-increment:s}
+.steps li::before{content:counter(s);flex:none;width:34px;height:34px;border-radius:50%;background:var(--marron);color:var(--crema);display:grid;place-items:center;font-family:var(--serif);font-size:1.1rem}
+.steps b{font-weight:500}
+
+/* ---------- Personaliza ---------- */
+.custom-wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(28px,5vw,64px);align-items:start}
+.custom-side{position:sticky;top:100px}
+.custom-side .pic{margin-top:30px;border-radius:var(--radio);overflow:hidden;box-shadow:var(--sombra);aspect-ratio:4/3}
+.custom-side .pic img{width:100%;height:100%;object-fit:cover}
+form.panel{background:#fff;border-radius:28px;padding:clamp(24px,4vw,44px);box-shadow:var(--sombra);display:grid;gap:22px}
+.field{display:grid;gap:8px}
+.field label,.field legend{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;font-weight:500}
+.field label i,.field legend i{color:var(--rosa-fuerte);font-style:normal}
+input[type=text],input[type=date],select,textarea{width:100%;font:inherit;color:inherit;background:var(--crema);border:1px solid var(--linea);border-radius:14px;padding:13px 16px;transition:border .25s,box-shadow .25s}
+textarea{resize:vertical;min-height:100px}
+input:focus,select:focus,textarea:focus{outline:0;border-color:var(--dorado);box-shadow:0 0 0 4px rgba(185,143,91,.15)}
+.field.err input,.field.err select,.field.err textarea{border-color:#c0505f}
+.msg{font-size:.78rem;color:#b13e4f;display:none}.field.err .msg{display:block}
+.hint{font-size:.76rem;color:var(--marron-claro);display:flex;justify-content:space-between;gap:12px}
+.hint .msg{display:none}.field.err .hint .msg{display:block}
+.hint #count{margin-left:auto}
+fieldset{border:0;display:grid;gap:10px}
+.opts{display:flex;flex-wrap:wrap;gap:9px}
+.opts label{position:relative;cursor:pointer;text-transform:none;letter-spacing:0;font-weight:400;font-size:.88rem}
+.opts input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.opts span{display:inline-block;padding:9px 16px;border-radius:999px;border:1px solid var(--linea);background:var(--crema);transition:.2s}
+.opts input:checked+span{background:var(--rosa-suave);border-color:var(--rosa-fuerte);color:#7a3c48}
+.opts input:focus-visible+span{outline:2px solid var(--dorado);outline-offset:2px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.note{font-size:.78rem;color:var(--marron-claro);text-align:center}
+
+/* ---------- Sobre nosotros ---------- */
+.about{background:var(--beige)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,80px);align-items:center}
+.about-img{position:relative}
+.about-img .a1{border-radius:var(--radio) var(--radio) 120px var(--radio);overflow:hidden;box-shadow:var(--sombra);aspect-ratio:4/4.4}
+.about-img img{width:100%;height:100%;object-fit:cover}
+.about-img .a2{position:absolute;width:42%;right:-18px;bottom:-26px;border-radius:18px;overflow:hidden;border:6px solid var(--beige);box-shadow:var(--sombra);aspect-ratio:1}
+.about p{color:var(--marron-claro);margin-bottom:16px}
+.values{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
+.values div{border-top:1px solid var(--dorado);padding-top:12px}
+.values b{font-family:var(--serif);font-weight:500;font-size:1.25rem;display:block}
+.values span{font-size:.84rem;color:var(--marron-claro)}
+
+/* ---------- Contacto ---------- */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:44px}
+.box{background:#fff;border-radius:var(--radio);padding:30px;box-shadow:0 2px 0 var(--linea)}
+.box h3{font-size:1.6rem;margin-bottom:14px}
+.info{list-style:none;display:grid;gap:12px;font-size:.95rem}
+.info li{display:flex;gap:12px;align-items:flex-start}.info li span:first-child{color:var(--dorado);width:22px;flex:none}
+.socials{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.soc{display:inline-flex;align-items:center;gap:9px;padding:11px 18px;border-radius:999px;border:1px solid var(--linea);background:var(--crema);font-size:.88rem;transition:.25s}
+.soc:hover{border-color:var(--dorado);transform:translateY(-2px)}
+.soc.off{opacity:.65}
+.cta-band{margin-top:26px;background:var(--marron);color:var(--crema);border-radius:28px;padding:clamp(28px,5vw,54px);display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.cta-band h3{font-size:clamp(1.7rem,3.4vw,2.5rem)}
+.cta-band p{opacity:.8;font-size:.95rem}
+
+/* ---------- Pie ---------- */
+footer{padding:44px 0 30px;border-top:1px solid var(--linea);text-align:center;font-size:.85rem;color:var(--marron-claro)}
+footer img{height:70px;margin:0 auto 12px}
+footer .foot-note{margin-top:10px;font-size:.75rem;opacity:.8}
+
+/* ---------- Modal de producto ---------- */
+.overlay{position:fixed;inset:0;background:rgba(60,38,32,.55);backdrop-filter:blur(4px);z-index:90;display:none;align-items:center;justify-content:center;padding:18px;overflow-y:auto}
+.overlay.open{display:flex;animation:fade .3s}
+@keyframes fade{from{opacity:0}}
+.modal{background:var(--crema);border-radius:28px;width:min(980px,100%);height:min(720px,calc(100vh - 36px));overflow:hidden;display:grid;grid-template-columns:1fr 1fr;position:relative;animation:rise .4s}
+@keyframes rise{from{transform:translateY(24px);opacity:0}}
+.m-gal{background:var(--beige);padding:22px;display:flex;flex-direction:column;gap:12px}
+.m-main{flex:1;min-height:0;border-radius:18px;overflow:hidden;background:#fff}
+.m-main{position:relative}
+.m-main img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.thumbs{display:flex;gap:10px}
+.thumbs button{width:62px;height:62px;border-radius:12px;overflow:hidden;border:2px solid transparent;opacity:.7;transition:.2s}
+.thumbs button.on{border-color:var(--dorado);opacity:1}
+.thumbs img{width:100%;height:100%;object-fit:cover}
+.m-info{padding:34px 32px;overflow-y:auto;display:grid;gap:16px;align-content:start}
+.m-info h2{font-size:2.2rem}
+.m-info .desc{color:var(--marron-claro);font-size:.95rem}
+.m-info ul.inc{list-style:none;display:grid;gap:5px;font-size:.88rem}
+.m-info ul.inc li::before{content:"✦ ";color:var(--dorado)}
+.x{position:absolute;top:14px;right:14px;width:42px;height:42px;border-radius:50%;background:#fff;z-index:2;font-size:1.3rem;box-shadow:0 4px 12px rgba(0,0,0,.12);transition:transform .3s}
+.x:hover{transform:rotate(90deg)}
+.warn{background:var(--rosa-suave);border-radius:12px;padding:9px 13px;font-size:.78rem;color:#7a3c48}
+
+/* ---------- Flotante WhatsApp y aviso ---------- */
+.wa-float{position:fixed;right:20px;bottom:20px;z-index:60;width:58px;height:58px;border-radius:50%;background:#2f7d5b;color:#fff;display:grid;place-items:center;box-shadow:0 12px 26px -8px rgba(47,125,91,.7);transition:transform .3s}
+.wa-float:hover{transform:scale(1.08)}.wa-float svg{width:28px;height:28px}
+.toast{position:fixed;left:50%;bottom:90px;transform:translate(-50%,30px);background:var(--marron);color:var(--crema);padding:13px 22px;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:.35s;z-index:120;max-width:92vw;text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- Animación al hacer scroll ---------- */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .9s ease,transform .9s ease}
+.rv.in{opacity:1;transform:none}
+
+/* ---------- Celulares y tablets ---------- */
+@media (max-width:980px){
+  .burger{display:flex;z-index:70}
+  .menu{position:fixed;inset:0;background:var(--crema);flex-direction:column;justify-content:center;gap:26px;transform:translateX(100%);transition:transform .45s cubic-bezier(.7,0,.2,1);z-index:60}
+  .menu.open{transform:none}
+  .menu a{font-size:1.1rem}
+  .hero-grid,.qr-grid,.custom-wrap,.about-grid,.contact-grid{grid-template-columns:1fr}
+  .hero{padding-top:110px;min-height:auto}
+  .hero-visual{order:-1;width:min(330px,82%)}
+  .fc1{left:-20px}.fc2{right:-14px;top:auto;bottom:-16px}
+  .intro-grid{grid-template-columns:1fr 1fr}.intro-grid>:first-child{grid-column:1/-1}
+  .custom-side{position:static}
+  .modal{grid-template-columns:1fr;overflow-y:auto;height:auto;max-height:calc(100vh - 36px)}
+  .m-main{flex:none;min-height:0;aspect-ratio:1}
+  .m-info{overflow:visible}
+  .about-img .a2{right:6px}
+}
+@media (max-width:560px){
+  .two{grid-template-columns:1fr}
+  .values{grid-template-columns:1fr}
+  .brand b{font-size:1.4rem}
+  .intro-grid{grid-template-columns:1fr}
+  .grid{grid-template-columns:1fr}
+  .btn{padding:13px 22px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}
+}
+
+/* ---------- Arma tu regalo (asistente) ---------- */
+.presets{display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;margin:30px 0 34px;font-size:.88rem;color:var(--marron-claro)}
+.presets>div{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.builder{display:grid;grid-template-columns:1.25fr .75fr;gap:28px;align-items:start}
+.step{display:grid;gap:22px}
+.step[hidden]{display:none}
+.step-head h3{font-size:1.9rem}
+.step-head p{font-size:.92rem;color:var(--marron-claro);margin-top:4px}
+.progress{list-style:none;display:flex;gap:8px;justify-content:space-between;margin-bottom:6px}
+.progress li{flex:1}
+.progress button{width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;font-size:.74rem;letter-spacing:.06em;text-transform:uppercase;color:var(--marron-claro);padding:4px 0;position:relative}
+.progress button:disabled{cursor:default}
+.progress span{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--linea);background:var(--crema);font-family:var(--serif);font-size:1.1rem;transition:.3s}
+.progress li.now span{background:var(--marron);color:var(--crema);border-color:var(--marron)}
+.progress li.now button{color:var(--marron);font-weight:500}
+.progress li.done span{background:var(--rosa-suave);border-color:var(--rosa-fuerte);color:#7a3c48}
+.pick-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
+.pick{position:relative;cursor:pointer;display:block}
+.pick input{position:absolute;opacity:0;inset:0;cursor:pointer;z-index:1}
+.pk{display:grid;border:1.5px solid var(--linea);border-radius:18px;overflow:hidden;background:var(--crema);transition:.25s;height:100%}
+.pk img{aspect-ratio:1;object-fit:cover;width:100%}
+.pk div{padding:10px 14px 14px;display:grid;gap:2px}
+.pk b{font-family:var(--serif);font-weight:500;font-size:1.2rem;line-height:1.15}
+.pk small{font-size:.78rem;color:var(--marron-claro)}
+.pk em{font-style:normal;color:var(--rosa-fuerte);font-weight:500;font-size:.9rem;margin-top:4px}
+.pick input:checked+.pk{border-color:var(--rosa-fuerte);box-shadow:0 0 0 3px rgba(181,112,124,.18);background:#fff}
+.pick input:focus-visible+.pk{outline:2px solid var(--dorado);outline-offset:3px}
+.grp+.grp{margin-top:20px}
+.grp h4{font-family:var(--serif);font-weight:500;font-size:1.3rem;margin-bottom:10px;color:var(--rosa-fuerte)}
+.item{display:grid;grid-template-columns:54px 1fr auto;gap:14px;align-items:center;padding:10px 12px;border:1px solid var(--linea);border-radius:16px;background:var(--crema);transition:.25s}
+.item+.item{margin-top:9px}
+.item.on{border-color:var(--rosa-fuerte);background:#fff}
+.th{width:54px;height:54px;border-radius:12px;overflow:hidden;background:var(--beige);display:grid;place-items:center;font-size:1.6rem}
+.th img{width:100%;height:100%;object-fit:cover}
+.item b{font-weight:500;font-size:.95rem;display:block;line-height:1.25}
+.item small{font-size:.78rem;color:var(--marron-claro);display:block}
+.item .pr{font-size:.85rem;color:var(--rosa-fuerte);font-weight:500}
+.qty{display:flex;align-items:center;gap:8px}
+.qty button{width:34px;height:34px;border-radius:50%;border:1px solid var(--marron);font-size:1.1rem;line-height:1;transition:.2s}
+.qty button:hover:not(:disabled){background:var(--marron);color:var(--crema)}
+.qty button:disabled{opacity:.3;cursor:default;border-color:var(--linea)}
+.qty .qn{min-width:18px;text-align:center;font-weight:500}
+.resumen{display:grid;gap:14px}
+.rs{background:var(--crema);border:1px solid var(--linea);border-radius:16px;padding:14px 16px;display:grid;grid-template-columns:1fr auto;gap:4px 12px;font-size:.92rem}
+.rs h5{grid-column:1;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--dorado);font-weight:500}
+.rs .linkbtn{grid-column:2;grid-row:1}
+.rs>div,.rs>ul{grid-column:1/-1}
+.rs ul{list-style:none;display:grid;gap:3px}
+.rs li{display:flex;justify-content:space-between;gap:12px}
+.rs .muted{color:var(--marron-claro)}
+.rs.tot{background:var(--rosa-suave);border-color:transparent;font-family:var(--serif);font-size:1.4rem;display:flex;justify-content:space-between;align-items:center}
+.linkbtn{font-size:.78rem;text-decoration:underline;text-underline-offset:3px;color:var(--marron-claro)}
+.linkbtn:hover{color:var(--rosa-fuerte)}
+.wiz-foot{position:sticky;bottom:0;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;background:#fff;border-top:1px solid var(--linea);margin:0 calc(-1 * clamp(24px,4vw,44px)) calc(-1 * clamp(24px,4vw,44px));padding:14px clamp(24px,4vw,44px);border-radius:0 0 28px 28px}
+.wf-total small{display:block;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--marron-claro)}
+.wf-total b{font-family:var(--serif);font-size:1.7rem;color:var(--rosa-fuerte);font-weight:600;line-height:1}
+.wf-btns{display:flex;gap:10px;align-items:center}
+.preview{position:sticky;top:96px;background:#fff;border-radius:28px;padding:24px;box-shadow:var(--sombra);display:flex;flex-direction:column;gap:14px;max-height:calc(100vh - 116px);overflow-y:auto}
+.preview>*{flex:none}
+.pv-top{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.pv-box{position:relative;aspect-ratio:1/1;border-radius:20px;overflow:hidden;background:linear-gradient(160deg,var(--rosa-suave),var(--beige))}
+.pv-box img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:fade .5s}
+.pv-empty{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:8px;text-align:center;padding:20px;font-size:.85rem;color:var(--marron-claro)}
+.pv-empty span{font-size:2.4rem}
+.pv-chips{display:flex;flex-wrap:wrap;gap:8px}
+.pv-chips .ct{position:relative;width:46px;height:46px;border-radius:50%;overflow:hidden;background:var(--beige);display:grid;place-items:center;font-size:1.3rem;border:2px solid #fff;box-shadow:0 3px 10px -3px rgba(107,74,66,.4);animation:pop .4s both}
+.pv-chips .ct img{width:100%;height:100%;object-fit:cover}
+.pv-chips .ct i{position:absolute;right:-2px;bottom:-2px;background:var(--marron);color:var(--crema);font-style:normal;font-size:.62rem;border-radius:999px;padding:1px 5px}
+.pv-list{list-style:none;display:grid;gap:4px;font-size:.86rem}
+.pv-list li{display:flex;justify-content:space-between;gap:10px}
+.pv-list .muted{color:var(--marron-claro)}
+.pv-card{background:var(--crema);border:1.5px dashed var(--dorado);border-radius:14px;padding:14px 16px;font-family:var(--serif);position:relative}
+.pv-card small{font-family:var(--sans);font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;color:var(--dorado)}
+.pv-card .to{font-size:1.25rem;font-style:italic;margin-top:4px}
+.pv-card .tx{font-size:1.05rem;white-space:pre-line;overflow-wrap:anywhere;color:var(--marron-claro)}
+.pv-card .fr{text-align:right;font-style:italic;margin-top:6px}
+.pv-total{display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid var(--linea);padding-top:12px}
+.pv-total span{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--marron-claro)}
+.pv-total b{font-family:var(--serif);font-size:1.9rem;color:var(--rosa-fuerte);font-weight:600}
+.wa-float{transition:transform .3s,opacity .3s}
+.in-builder .wa-float{opacity:0;pointer-events:none}
+@media (max-width:980px){
+  .builder{grid-template-columns:minmax(0,1fr)}
+  .preview{position:static;max-height:none}
+}
+@media (max-width:560px){
+  .progress button em{display:none}
+  .progress li.now button em{display:block}
+  .item{grid-template-columns:46px 1fr auto;gap:10px;padding:9px}
+  .th{width:46px;height:46px}
+  .wiz-foot{padding-block:12px;flex-wrap:nowrap;gap:10px}
+  .wf-total b{font-size:1.45rem}
+  .wf-btns{gap:8px}
+  .wf-btns .btn{padding:11px 16px;font-size:.84rem}
+  .wf-btns .btn svg{width:16px;height:16px}
+  #btn-back .bt,.xl{display:none}
+}
+</style>
+</head>
+
+<body>
+
+<!-- ============================ ENCABEZADO ============================ -->
+<header id="top">
+  <div class="wrap nav">
+    <a href="#inicio" class="brand" aria-label="ZARIA, ir al inicio">
+      <img src="img/logo-z.png" alt="">
+      <b>ZARIA</b>
+    </a>
+    <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span><span></span></button>
+    <ul class="menu" id="menu">
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#catalogo">Catálogo</a></li>
+      <li><a href="#personaliza">Arma tu regalo</a></li>
+      <li><a href="#nosotros">Nosotros</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+      <li><a href="#personaliza" class="btn btn-primary btn-sm">Hacer pedido</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+
+<!-- ============================== INICIO ============================== -->
+<section class="hero" id="inicio">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Puno · Perú</span>
+      <h1>Regalos que cuentan <em>historias</em></h1>
+      <p class="lead">Creamos detalles especiales para convertir momentos cotidianos en recuerdos inolvidables.</p>
+      <div class="hero-cta">
+        <a href="#catalogo" class="btn btn-primary">Explorar el catálogo</a>
+        <a href="#personaliza" class="btn btn-ghost">Arma tu regalo</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <span class="sparkle sp1">✦</span><span class="sparkle sp2">✦</span>
+      <!-- FOTO PRINCIPAL: cambia la ruta en src para usar otra foto -->
+      <div class="arch"><img src="img/panel-caja-cerrada.jpg" alt="Caja de regalo crema con lazo rosa y logo ZARIA"></div>
+      <div class="float-card fc1"><i>🎀</i><div><b>Hecho a mano</b><small>con mucho cariño</small></div></div>
+      <div class="float-card fc2"><i>✨</i><div><b>100% personalizado</b><small>a tu manera</small></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= PRESENTACIÓN BREVE ======================= -->
+<div class="intro">
+  <div class="wrap intro-grid">
+    <div class="rv">
+      <h2>Más que un regalo, <em>un detalle con alma.</em></h2>
+    </div>
+    <div class="feat rv"><div class="ic">🎁</div><b>Cajas únicas</b><p>Armadas a tu gusto, con tarjetas y mensajes propios.</p></div>
+    <div class="feat rv"><div class="ic">🌸</div><b>Flores eternas</b><p>Ramos de limpiapipas que nunca se marchitan.</p></div>
+    <div class="feat rv"><div class="ic">💌</div><b>Sorpresa digital</b><p>Un QR con tu canción, fotos y mensaje.</p></div>
+  </div>
+</div>
+
+<!-- ============================ CATÁLOGO ============================ -->
+<section id="catalogo">
+  <div class="wrap">
+    <div class="center rv">
+      <span class="eyebrow">Catálogo</span>
+      <h2 class="sec-title">Elige tu <em>detalle</em> favorito</h2>
+      <p class="sec-lead">Toca cualquier producto para ver más fotos, opciones de personalización y pedirlo.</p>
+    </div>
+    <div class="filters" id="filters" role="tablist" aria-label="Filtrar por categoría"></div>
+    <div class="grid" id="grid" aria-live="polite"></div>
+    <p class="note" style="margin-top:30px">Los precios mostrados son <b>de ejemplo</b> y se confirman por WhatsApp al momento de tu pedido.</p>
+  </div>
+</section>
+
+<!-- ============================ EXPERIENCIA QR ============================ -->
+<section class="qr">
+  <div class="wrap qr-grid">
+    <div class="qr-img rv"><img src="img/triptico-qr.jpg" alt="Caja ZARIA cerrada, abierta con peluche y flores, y celular mostrando la sorpresa digital" loading="lazy"></div>
+    <div class="rv">
+      <span class="eyebrow">Experiencia ZARIA</span>
+      <h2 class="sec-title">Una caja que <em>se escucha</em> y se ve</h2>
+      <p class="sec-lead">Agrega a tu regalo una tarjeta con código QR que lleva a una página privada con la canción de ustedes, fotos y un mensaje.</p>
+      <ol class="steps">
+        <li><div><b>Eliges el regalo</b><br><span style="color:var(--marron-claro);font-size:.9rem">Caja, flores, joyería o temático.</span></div></li>
+        <li><div><b>Nos cuentas la historia</b><br><span style="color:var(--marron-claro);font-size:.9rem">Canción, fotos y dedicatoria.</span></div></li>
+        <li><div><b>Escanea y sorprende</b><br><span style="color:var(--marron-claro);font-size:.9rem">Quien lo recibe descubre el mensaje en su celular.</span></div></li>
+      </ol>
+      <button class="btn btn-primary" data-goto-custom data-extra="Tarjeta QR de sorpresa digital">Quiero mi sorpresa con QR</button>
+    </div>
+  </div>
+</section>
+
+<!-- ========================= ARMA TU REGALO ========================= -->
+<section id="personaliza">
+  <div class="wrap">
+    <div class="center rv">
+      <span class="eyebrow">Arma tu regalo</span>
+      <h2 class="sec-title">Crea un regalo <em>único</em></h2>
+      <p class="sec-lead">Elige la caja, agrega los detalles que quieras y escribe tu mensaje. Verás cómo queda y el total estimado antes de enviarnos tu pedido por WhatsApp.</p>
+    </div>
+
+    <div class="presets rv"><span>Ideas rápidas:</span><div id="presets"></div></div>
+
+    <div class="builder">
+      <form class="panel" id="form" novalidate>
+        <ol class="progress" id="progress" aria-label="Pasos para armar tu regalo"></ol>
+
+        <!-- PASO 1 · CAJA -->
+        <div class="step" data-step="1">
+          <div class="step-head"><h3>Elige tu caja</h3><p>Es la base de tu regalo. Las fotos son referenciales.</p></div>
+          <div class="field" id="f-caja">
+            <div class="pick-grid" id="caja-grid" role="radiogroup" aria-label="Caja"></div>
+            <span class="msg">Elige una caja para continuar.</span>
+          </div>
+          <fieldset class="field"><legend>Tamaño</legend><div class="opts" id="tam-opts"></div></fieldset>
+        </div>
+
+        <!-- PASO 2 · DETALLES -->
+        <div class="step" data-step="2" hidden>
+          <div class="step-head"><h3>Agrega tus detalles</h3><p>Usa + y − para elegir cuántos quieres de cada uno.</p></div>
+          <div class="field" id="f-items">
+            <div id="grupos"></div>
+            <span class="msg">Agrega al menos un detalle a tu caja.</span>
+          </div>
+        </div>
+
+        <!-- PASO 3 · TARJETA Y ENTREGA -->
+        <div class="step" data-step="3" hidden>
+          <div class="step-head"><h3>Tu tarjeta y la entrega</h3><p>Escribe lo que quieres decir. Lo verás en la vista previa.</p></div>
+          <fieldset class="field"><legend>Estilo de tarjeta</legend><div class="opts" id="estilo-opts"></div></fieldset>
+          <div class="two">
+            <div class="field" id="f-destino">
+              <label for="destino">Nombre de quien recibe <i>*</i></label>
+              <input type="text" id="destino" maxlength="40" placeholder="Ej. Ana" autocomplete="off">
+              <span class="msg">Escribe el nombre de la persona que recibirá el regalo.</span>
+            </div>
+            <div class="field" id="f-firma">
+              <label for="firma">De parte de (opcional)</label>
+              <input type="text" id="firma" maxlength="40" placeholder="Ej. Luis" autocomplete="off">
+            </div>
+          </div>
+          <div class="field" id="f-mensaje">
+            <label for="mensaje">Mensaje especial <i>*</i></label>
+            <textarea id="mensaje" maxlength="220" placeholder="Ej. ¡Eres única! Con amor, Luis."></textarea>
+            <div class="hint"><span class="msg">Escribe el mensaje que irá en la tarjeta.</span><span id="count">0/220</span></div>
+          </div>
+          <div class="two">
+            <div class="field" id="f-fecha">
+              <label for="fecha">Fecha de entrega (opcional)</label>
+              <input type="date" id="fecha">
+              <span class="msg">Elige una fecha de hoy en adelante.</span>
+            </div>
+            <fieldset class="field"><legend>Entrega</legend><div class="opts" id="entrega-opts"></div></fieldset>
+          </div>
+          <div class="field">
+            <label for="pref">Preferencias adicionales</label>
+            <textarea id="pref" maxlength="300" placeholder="Colores favoritos, gustos, presupuesto aproximado, lo que no le gusta…"></textarea>
+          </div>
+          <div class="field" id="f-cliente">
+            <label for="cliente">Tu nombre <i>*</i></label>
+            <input type="text" id="cliente" maxlength="40" placeholder="Para saber con quién hablamos" autocomplete="name">
+            <span class="msg">Escribe tu nombre.</span>
+          </div>
+        </div>
+
+        <!-- PASO 4 · RESUMEN -->
+        <div class="step" data-step="4" hidden>
+          <div class="step-head"><h3>Revisa y envía</h3><p>Si todo está bien, envíanos tu pedido. Te confirmaremos disponibilidad y precio final por WhatsApp.</p></div>
+          <div id="resumen" class="resumen"></div>
+          <p class="note">No se cobra nada en este paso. Los precios son de ejemplo hasta que ZARIA te los confirme.</p>
+        </div>
+
+        <!-- BARRA INFERIOR: total y botones -->
+        <div class="wiz-foot">
+          <div class="wf-total"><small>Total estimado</small><b id="wf-total">S/ 0</b></div>
+          <div class="wf-btns">
+            <button type="button" class="btn btn-ghost btn-sm" id="btn-back" aria-label="Atrás">←<span class="bt"> Atrás</span></button>
+            <button type="button" class="btn btn-primary" id="btn-next">Siguiente →</button>
+          </div>
+        </div>
+      </form>
+
+      <!-- VISTA PREVIA EN VIVO -->
+      <aside class="preview" id="preview" aria-label="Vista previa de tu regalo">
+        <div class="pv-top"><span class="eyebrow">Tu regalo</span><button type="button" class="linkbtn" id="reset">Empezar de nuevo</button></div>
+        <div class="pv-box"><img id="pv-img" src="" alt="" hidden><div class="pv-empty" id="pv-empty"><span>🎁</span>Elige una caja para ver cómo va quedando</div></div>
+        <div class="pv-chips" id="pv-chips"></div>
+        <ul class="pv-list" id="pv-list"></ul>
+        <div class="pv-card" id="pv-card"></div>
+        <div class="pv-total"><span>Total estimado</span><b id="pv-total">S/ 0</b></div>
+        <p class="note" style="text-align:left">Precios de ejemplo. Tu regalo se guarda en este dispositivo para que lo continúes después.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ SOBRE NOSOTROS ============================ -->
+<section class="about" id="nosotros">
+  <div class="wrap about-grid">
+    <div class="about-img rv">
+      <div class="a1"><img src="img/ramo-limpiapipas.jpg" alt="Ramo de flores de limpiapipas con peluche" loading="lazy" style="object-position:35% center"></div>
+      <div class="a2"><img src="img/panel-caja-abierta.jpg" alt="Caja ZARIA abierta con peluche, flores y chocolates" loading="lazy"></div>
+    </div>
+    <div class="rv">
+      <span class="eyebrow">Sobre nosotros</span>
+      <h2 class="sec-title">Detalles que hacen <em>especial el momento</em></h2>
+      <p>ZARIA nace en Puno con una idea sencilla: que regalar sea una forma de contar una historia. Cada caja, cada ramo y cada joya se prepara pensando en la persona que lo va a recibir.</p>
+      <p>Combinamos materiales cálidos, colores suaves y toques de nuestra tierra para crear regalos con carácter, que se sienten cercanos y se recuerdan.</p>
+      <div class="values">
+        <div><b>Creatividad</b><span>Ideas nuevas en cada pedido.</span></div>
+        <div><b>Personalización</b><span>Tu nombre, tu mensaje, tu estilo.</span></div>
+        <div><b>Valor sentimental</b><span>Cada detalle tiene un porqué.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== CONTACTO ============================== -->
+<section id="contacto">
+  <div class="wrap">
+    <div class="center rv">
+      <span class="eyebrow">Contacto</span>
+      <h2 class="sec-title">Hablemos de tu <em>próximo detalle</em></h2>
+    </div>
+    <div class="contact-grid">
+      <div class="box rv">
+        <h3>Atención</h3>
+        <ul class="info" id="info"></ul>
+      </div>
+      <div class="box rv">
+        <h3>Síguenos</h3>
+        <div class="socials" id="socials"></div>
+        <p class="note" style="text-align:left;margin-top:16px">Muéstranos tus regalos entregados y descubre nuevos diseños.</p>
+      </div>
+    </div>
+    <div class="cta-band rv">
+      <div><h3>¿Tienes una idea en mente?</h3><p>Escríbenos y la hacemos realidad.</p></div>
+      <a href="#" class="btn btn-wa" id="wa-contact">Escribir por WhatsApp</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <img src="img/logo.png" alt="ZARIA, detalles que hacen especial el momento">
+  <div>© <span id="year"></span> ZARIA · Puno, Perú</div>
+  <div class="foot-note">Las fotografías son referenciales. Los precios son de ejemplo y se confirman por WhatsApp.</div>
+</footer>
+
+<!-- Botón flotante de WhatsApp -->
+<a class="wa-float" id="wa-float" href="#" aria-label="Escribir por WhatsApp" target="_blank" rel="noopener">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm5.8 14.12c-.25.69-1.43 1.32-1.97 1.37-.5.05-1.13.07-1.82-.11a16.6 16.6 0 0 1-1.65-.61c-2.9-1.25-4.78-4.17-4.93-4.36-.14-.19-1.18-1.57-1.18-3 0-1.43.75-2.13 1.01-2.42.27-.29.58-.36.78-.36h.56c.18 0 .42-.07.66.5.25.6.84 2.06.91 2.21.07.15.12.32.02.51-.1.19-.15.31-.29.48-.15.17-.31.37-.44.5-.15.15-.3.31-.13.6.17.29.76 1.25 1.63 2.03 1.12 1 2.06 1.31 2.35 1.46.29.15.46.12.63-.07.17-.19.73-.85.93-1.14.19-.29.39-.24.66-.15.27.1 1.7.8 1.99.95.29.15.49.22.56.34.07.12.07.7-.18 1.39Z"/></svg>
+</a>
+
+<!-- Ventana de detalle de producto -->
+<div class="overlay" id="overlay" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="m-title">
+    <button class="x" id="m-close" aria-label="Cerrar">×</button>
+    <div class="m-gal">
+      <div class="m-main"><img id="m-img" src="" alt=""></div>
+      <div class="thumbs" id="m-thumbs"></div>
+    </div>
+    <div class="m-info">
+      <span class="eyebrow" id="m-cat"></span>
+      <h2 id="m-title"></h2>
+      <div class="price" id="m-price"></div>
+      <p class="desc" id="m-desc"></p>
+      <ul class="inc" id="m-inc"></ul>
+      <div class="field" id="m-opts-box"><label>Personaliza</label><div class="opts" id="m-opts"></div></div>
+      <div class="field" id="mf-dest"><label for="m-dest">Para quién es <i>*</i></label><input type="text" id="m-dest" maxlength="40" placeholder="Ej. Ana"><span class="msg">Escribe el nombre de quien recibe.</span></div>
+      <div class="field" id="mf-msg"><label for="m-msg">Mensaje en la tarjeta <i>*</i></label><textarea id="m-msg" maxlength="220" style="min-height:76px" placeholder="Ej. ¡Eres única! Con amor, Luis."></textarea><span class="msg">Escribe el mensaje de la tarjeta.</span></div>
+      <button class="btn btn-wa" id="m-order">Pedir por WhatsApp</button>
+      <p class="warn">Precio de ejemplo: ZARIA te confirma el valor final por WhatsApp.</p>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+/* =====================================================================
+   ★★★ ZONA EDITABLE — AQUÍ CAMBIAS TODO SIN SABER PROGRAMAR ★★★
+   Edita solo lo que está entre comillas "…". No borres comas ni llaves.
+   ===================================================================== */
+
+/* 1) NÚMERO DE WHATSAPP
+   Escribe el número con código de país y SIN "+", espacios ni guiones.
+   Perú = 51. Ejemplo: si tu celular es 987 654 321 → "51987654321"
+   ⚠️ El número de abajo es PROVISIONAL (falso): reemplázalo por el tuyo. */
+const WHATSAPP = "51900000000";
+
+/* 2) INFORMACIÓN DE ATENCIÓN (aparece en la sección Contacto) */
+const ATENCION = [
+  { icono: "📍", texto: "Puno, Perú" },
+  { icono: "🕘", texto: "Horario de atención: [EDITAR · ej. Lunes a sábado, 9:00 a 19:00]" },
+  { icono: "🚚", texto: "Entregas: [EDITAR · ej. delivery en Puno ciudad / recojo coordinado]" },
+  { icono: "💬", texto: "Respondemos por WhatsApp lo antes posible" }
+];
+
+/* 3) REDES SOCIALES
+   Pega el enlace completo en "url" (ej. "https://www.instagram.com/tu_usuario").
+   Si dejas "url" vacío "", el botón avisa que aún no está configurado. */
+const REDES = [
+  { nombre: "Instagram", url: "" },
+  { nombre: "Facebook",  url: "" },
+  { nombre: "TikTok",    url: "" }
+];
+
+/* 4) CATEGORÍAS del catálogo (el "id" debe coincidir con el de los productos) */
+const CATEGORIAS = [
+  { id: "cajas",    nombre: "Cajas de regalo" },
+  { id: "flores",   nombre: "Flores eternas" },
+  { id: "joyeria",  nombre: "Joyería" },
+  { id: "tematicos",nombre: "Regalos temáticos" }
+];
+
+/* 5) PRODUCTOS
+   Para cambiar una foto: cambia "img" por la ruta de tu foto (ej. "img/mi-foto.jpg").
+   Para el precio: cambia "precio" (número en soles). "fotos" son las miniaturas del detalle.
+   "opciones" son las casillas de personalización que verá el cliente. */
+const PRODUCTOS = [
+  {
+    id: "caja-madre", categoria: "cajas",
+    nombre: "Caja Día de la Madre",
+    descripcion: "Ramo de rosas, vela aromática, collar con dije de corazón, bombones y lámpara con fotos, todo en una caja rosa con tu mensaje.",
+    precio: 120,                                   // ← PRECIO DE EJEMPLO (editable)
+    img: "img/caja-dia-madre.jpg",
+    fotos: ["img/caja-dia-madre.jpg", "img/rosas-ramo.jpg", "img/collar-corazon.jpg"],
+    incluye: ["Ramo de rosas y flores secas", "Vela aromática", "Collar con dije", "Bombones", "Lámpara LED con fotos", "Tarjeta con mensaje"],
+    opciones: ["Con lámpara de fotos", "Con collar", "Con vela", "Con bombones", "Tarjeta QR"]
+  },
+  {
+    id: "caja-crema", categoria: "cajas",
+    nombre: "Caja Crema Sorpresa",
+    descripcion: "Caja elegante con peluche, ramo de flores secas, collar delicado, bombones y una tarjeta QR con tu canción, fotos y mensaje.",
+    precio: 95,                                    // ← PRECIO DE EJEMPLO (editable)
+    img: "img/panel-caja-abierta.jpg",
+    fotos: ["img/panel-caja-abierta.jpg", "img/panel-caja-cerrada.jpg", "img/panel-qr-celular.jpg"],
+    incluye: ["Peluche con lazo", "Ramo de flores secas", "Collar", "Bombones", "Tarjeta QR con sorpresa digital"],
+    opciones: ["Peluche", "Collar", "Bombones", "Tarjeta QR", "Sorpresa «Abrir al final»"]
+  },
+  {
+    id: "ramo-limpiapipas", categoria: "flores",
+    nombre: "Ramo Eterno de Limpiapipas",
+    descripcion: "Flores de limpiapipas hechas a mano con lavanda, eucalipto y flores secas, envueltas en papel kraft con tarjeta. No se marchitan.",
+    precio: 45,                                    // ← PRECIO DE EJEMPLO (editable)
+    img: "img/ramo-limpiapipas.jpg",
+    fotos: ["img/ramo-limpiapipas.jpg", "img/ramo-detalle.jpg"],
+    incluye: ["Flores de limpiapipas a mano", "Flores secas y eucalipto", "Papel kraft y lazo", "Tarjeta con dedicatoria"],
+    opciones: ["Con peluche capibara", "Tonos rojos y amarillos", "Tonos rosados", "Solo flores"]
+  },
+  {
+    id: "collar-corazon", categoria: "joyeria",
+    nombre: "Collar Corazón Personalizado",
+    descripcion: "Collar delicado con dije de corazón, presentado en estuche de terciopelo. También disponible en pulsera o con dije de inicial.",
+    precio: 60,                                    // ← PRECIO DE EJEMPLO (editable)
+    img: "img/collar-corazon.jpg",
+    fotos: ["img/collar-corazon.jpg"],
+    incluye: ["Collar o pulsera a elegir", "Dije de corazón o inicial", "Estuche de terciopelo"],
+    opciones: ["Collar", "Pulsera", "Dije con inicial", "Dije de corazón", "Con estuche"]
+  },
+  {
+    id: "caja-tematica", categoria: "tematicos",
+    nombre: "Caja Temática de Personajes",
+    descripcion: "Caja azul para fans del anime y los videojuegos: peluche, snacks, lámpara decorativa, tarjeta QR de colección y detalles del personaje favorito.",
+    precio: 110,                                   // ← PRECIO DE EJEMPLO (editable)
+    img: "img/caja-tematica-azul.jpg",
+    fotos: ["img/caja-tematica-azul.jpg"],
+    incluye: ["Peluche del personaje", "Snacks y chocolates", "Lámpara decorativa", "Tarjeta QR de colección", "Tarjeta de agradecimiento"],
+    opciones: ["Peluche", "Snacks", "Lámpara decorativa", "Tarjeta QR", "Otro personaje (lo indico en el mensaje)"]
+  }
+];
+
+/* 6) ARMADOR «ARMA TU REGALO»
+   Todo lo que el cliente puede elegir está aquí. Los precios son DE EJEMPLO: cámbialos por los tuyos.
+   - id:     nombre corto SIN espacios ni tildes (no lo repitas).
+   - precio: número en soles.
+   - img:    foto (opcional). Si no hay foto, se muestra el "emoji".
+   - max:    cantidad máxima que el cliente puede agregar (si no pones, son 5).
+   - nota:   texto que se añade al mensaje de WhatsApp cuando eligen ese detalle (opcional). */
+
+/* 6a) CAJAS (el cliente elige una) */
+const CAJAS = [
+  { id: "crema", nombre: "Caja Crema", desc: "Elegante, con lazo rosa",   precio: 25, img: "img/panel-caja-cerrada.jpg" },   // ← PRECIO DE EJEMPLO
+  { id: "rosa",  nombre: "Caja Rosa",  desc: "Cálida y romántica",        precio: 25, img: "img/caja-dia-madre.jpg" },        // ← PRECIO DE EJEMPLO
+  { id: "azul",  nombre: "Caja Azul Noche", desc: "Para fans y temáticos", precio: 25, img: "img/caja-tematica-azul.jpg" }    // ← PRECIO DE EJEMPLO
+];
+
+/* 6b) TAMAÑOS (se suma «extra» al precio de la caja) */
+const TAMANOS = [
+  { id: "p", nombre: "Pequeña", extra: 0 },
+  { id: "m", nombre: "Mediana", extra: 15 },   // ← la «Mediana» (2.ª) viene marcada al inicio
+  { id: "g", nombre: "Grande",  extra: 30 }
+];
+
+/* 6c) DETALLES que se pueden agregar, organizados por grupos */
+const GRUPOS = [
+  { id: "flores", nombre: "Flores", items: [
+    { id: "limpiapipas", nombre: "Ramo de limpiapipas", desc: "Flores hechas a mano que no se marchitan", precio: 35, img: "img/ramo-detalle.jpg", max: 3 },
+    { id: "rosas",       nombre: "Ramo de rosas y flores secas", desc: "Con papel y lazo", precio: 40, img: "img/rosas-ramo.jpg", max: 3 },
+    { id: "flor",        nombre: "Flor individual de limpiapipas", desc: "Para acompañar la caja", precio: 8, emoji: "🌷", max: 10 }
+  ]},
+  { id: "peluches", nombre: "Peluches", items: [
+    { id: "osito",     nombre: "Osito con lazo", desc: "Suave y tierno", precio: 30, emoji: "🧸", max: 3 },
+    { id: "capibara",  nombre: "Capibara de peluche", desc: "El favorito del momento", precio: 30, emoji: "🧸", max: 3 },
+    { id: "personaje", nombre: "Peluche de personaje", desc: "Anime o videojuegos (indícalo en el mensaje)", precio: 35, emoji: "🎎", max: 3, nota: "Indicaré el personaje en las preferencias" }
+  ]},
+  { id: "joyeria", nombre: "Joyería", items: [
+    { id: "collar",  nombre: "Collar con dije de corazón", desc: "Con estuche de terciopelo", precio: 60, img: "img/collar-corazon.jpg", max: 3 },
+    { id: "pulsera", nombre: "Pulsera personalizada", desc: "Con inicial o detalle", precio: 40, emoji: "📿", max: 3 },
+    { id: "dije",    nombre: "Dije con inicial", desc: "Para colgar o regalar aparte", precio: 35, emoji: "✨", max: 3, nota: "Indicaré la inicial en las preferencias" }
+  ]},
+  { id: "dulces", nombre: "Dulces", items: [
+    { id: "bombones", nombre: "Bombones (3 unidades)", desc: "Dorados, de regalo", precio: 12, emoji: "🍫", max: 5 },
+    { id: "snacks",   nombre: "Snacks surtidos", desc: "Galletas, chocolates y más", precio: 15, emoji: "🍪", max: 5 }
+  ]},
+  { id: "detalles", nombre: "Detalles especiales", items: [
+    { id: "vela",    nombre: "Vela aromática", desc: "Con lazo y etiqueta ZARIA", precio: 25, emoji: "🕯️", max: 3 },
+    { id: "lampara", nombre: "Lámpara LED con fotos", desc: "Acrílico con tus fotos", precio: 45, emoji: "💡", max: 2, nota: "Te enviaré las fotos por este chat" },
+    { id: "qr",      nombre: "Tarjeta QR de sorpresa digital", desc: "Canción, fotos y mensaje en el celular", precio: 20, emoji: "📱", max: 1, nota: "Te enviaré la canción, fotos y mensaje para el QR" }
+  ]}
+];
+
+/* 6d) ESTILOS DE TARJETA y 6e) FORMAS DE ENTREGA (solo cambia los textos) */
+const ESTILOS_TARJETA = ["Amor", "Cumpleaños", "Gracias", "Día de la Madre", "Amistad", "Aniversario", "Disculpas", "Otro"];
+const ENTREGAS = ["Recojo (lo coordinamos)", "Delivery en Puno (lo coordinamos)"];
+
+/* 6f) IDEAS RÁPIDAS: combinaciones ya armadas que el cliente puede editar.
+   Los nombres de caja, tamaño y detalles deben coincidir con los «id» de arriba. */
+const IDEAS = [
+  { nombre: "Romántico",       emoji: "💕", caja: "crema", tam: "m", estilo: "Amor",            items: { rosas: 1, osito: 1, collar: 1, bombones: 1, qr: 1 } },
+  { nombre: "Cumpleaños",      emoji: "🎂", caja: "rosa",  tam: "m", estilo: "Cumpleaños",      items: { osito: 1, snacks: 1, bombones: 1, vela: 1 } },
+  { nombre: "Día de la Madre", emoji: "🌸", caja: "rosa",  tam: "g", estilo: "Día de la Madre", items: { rosas: 1, vela: 1, collar: 1, lampara: 1, bombones: 1 } },
+  { nombre: "Fan del anime",   emoji: "🎮", caja: "azul",  tam: "m", estilo: "Amistad",         items: { personaje: 1, snacks: 1, lampara: 1, qr: 1 } }
+];
+
+/* 7) Moneda */
+const MONEDA = "S/";
+
+/* =====================================================================
+   FIN DE LA ZONA EDITABLE. Lo que sigue es el funcionamiento.
+   ===================================================================== */
+
+const $ = (s, r=document) => r.querySelector(s);
+const $$ = (s, r=document) => [...r.querySelectorAll(s)];
+const esc = t => String(t).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt = n => `${MONEDA} ${Number(n).toFixed(0)}`;
+const catName = id => (CATEGORIAS.find(c => c.id === id) || {}).nombre || "";
+
+/* ---------- Aviso breve ---------- */
+let toastT;
+function toast(msg){const t=$('#toast');t.textContent=msg;t.classList.add('show');clearTimeout(toastT);toastT=setTimeout(()=>t.classList.remove('show'),3200);}
+
+/* ---------- WhatsApp ---------- */
+const waLink = texto => `https://wa.me/${WHATSAPP.replace(/\D/g,'')}?text=${encodeURIComponent(texto)}`;
+function abrirWA(texto){
+  if (WHATSAPP === "51900000000") toast("Recuerda: el número de WhatsApp es provisional. Edítalo en el código.");
+  window.open(waLink(texto), '_blank', 'noopener');
+}
+$('#wa-float').href = waLink("Hola ZARIA, quisiera más información sobre sus regalos 😊");
+$('#wa-contact').href = waLink("Hola ZARIA, quisiera más información sobre sus regalos 😊");
+$('#wa-contact').target = "_blank"; $('#wa-contact').rel = "noopener";
+
+/* ---------- Menú móvil ---------- */
+const burger = $('#burger'), menu = $('#menu');
+function cerrarMenu(){menu.classList.remove('open');burger.classList.remove('open');burger.setAttribute('aria-expanded','false');document.body.style.overflow='';}
+burger.addEventListener('click',()=>{const o=menu.classList.toggle('open');burger.classList.toggle('open',o);burger.setAttribute('aria-expanded',o);document.body.style.overflow=o?'hidden':'';});
+$$('#menu a').forEach(a=>a.addEventListener('click',cerrarMenu));
+window.addEventListener('scroll',()=>$('#top').classList.toggle('scrolled',scrollY>30),{passive:true});
+$('#top').classList.toggle('scrolled',scrollY>30);
+
+/* Enlace activo según la sección visible */
+const secciones = ['inicio','catalogo','personaliza','nosotros','contacto'].map(id=>document.getElementById(id));
+const spy = new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){$$('#menu a').forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+e.target.id && !a.classList.contains('btn')));}}),{rootMargin:'-45% 0px -50% 0px'});
+secciones.forEach(s=>spy.observe(s));
+
+/* ---------- Aparecer al hacer scroll ---------- */
+const rv = new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');rv.unobserve(e.target);}}),{threshold:.12});
+$$('.rv').forEach(el=>rv.observe(el));
+
+/* ---------- Catálogo + filtros ---------- */
+let filtro = "todos";
+function pintarFiltros(){
+  const lista = [{id:"todos",nombre:"Todos"}, ...CATEGORIAS];
+  $('#filters').innerHTML = lista.map(c=>`<button class="chip ${c.id===filtro?'on':''}" role="tab" aria-selected="${c.id===filtro}" data-cat="${c.id}">${esc(c.nombre)}</button>`).join('');
+  $$('#filters .chip').forEach(b=>b.addEventListener('click',()=>{filtro=b.dataset.cat;pintarFiltros();pintarCatalogo();}));
+}
+function pintarCatalogo(){
+  const lista = PRODUCTOS.filter(p=>filtro==="todos"||p.categoria===filtro);
+  $('#grid').innerHTML = lista.length ? lista.map((p,i)=>`
+    <article class="card" style="animation-delay:${i*70}ms">
+      <div class="ph" data-open="${p.id}" tabindex="0" role="button" aria-label="Ver detalle de ${esc(p.nombre)}">
+        <img src="${p.img}" alt="${esc(p.nombre)}" loading="lazy"><span class="tag">${esc(catName(p.categoria))}</span>
+      </div>
+      <div class="body">
+        <h3>${esc(p.nombre)}</h3>
+        <p>${esc(p.descripcion)}</p>
+        <div class="row">
+          <div class="price">${fmt(p.precio)}<small>Precio de ejemplo · editable</small></div>
+          <button class="btn btn-primary btn-sm" data-open="${p.id}">Ver y pedir</button>
+        </div>
+      </div>
+    </article>`).join('') : `<p class="empty">Pronto habrá productos en esta categoría.</p>`;
+  $$('#grid [data-open]').forEach(el=>{
+    el.addEventListener('click',()=>abrirModal(el.dataset.open));
+    el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();abrirModal(el.dataset.open);}});
+  });
+}
+
+/* ---------- Detalle de producto (ventana) ---------- */
+let prodActual = null, ultimoFoco = null;
+function abrirModal(id){
+  const p = PRODUCTOS.find(x=>x.id===id); if(!p) return;
+  prodActual = p; ultimoFoco = document.activeElement;
+  $('#m-cat').textContent = catName(p.categoria);
+  $('#m-title').textContent = p.nombre;
+  $('#m-price').innerHTML = `${fmt(p.precio)} <small style="display:inline;font-size:.72rem;margin-left:6px">precio de ejemplo</small>`;
+  $('#m-desc').textContent = p.descripcion;
+  $('#m-inc').innerHTML = (p.incluye||[]).map(i=>`<li>${esc(i)}</li>`).join('');
+  $('#m-opts').innerHTML = (p.opciones||[]).map((o,i)=>`<label><input type="checkbox" value="${esc(o)}"><span>${esc(o)}</span></label>`).join('');
+  $('#m-opts-box').style.display = (p.opciones||[]).length ? '' : 'none';
+  $('#m-dest').value=''; $('#m-msg').value='';
+  $$('#m-info .err, .m-info .err').forEach(f=>f.classList.remove('err'));
+  const fotos = p.fotos && p.fotos.length ? p.fotos : [p.img];
+  mostrarFoto(fotos[0], p.nombre);
+  $('#m-thumbs').innerHTML = fotos.length>1 ? fotos.map((f,i)=>`<button class="${i?'':'on'}" data-f="${f}" aria-label="Foto ${i+1}"><img src="${f}" alt=""></button>`).join('') : '';
+  $$('#m-thumbs button').forEach(b=>b.addEventListener('click',()=>{$$('#m-thumbs button').forEach(x=>x.classList.remove('on'));b.classList.add('on');mostrarFoto(b.dataset.f,p.nombre);}));
+  $('#overlay').classList.add('open'); $('#overlay').setAttribute('aria-hidden','false');
+  document.body.style.overflow='hidden';
+  setTimeout(()=>$('#m-close').focus(),50);
+}
+function mostrarFoto(src,alt){const i=$('#m-img');i.src=src;i.alt=alt;}
+function cerrarModal(){
+  $('#overlay').classList.remove('open'); $('#overlay').setAttribute('aria-hidden','true');
+  document.body.style.overflow = menu.classList.contains('open') ? 'hidden' : '';
+  if(ultimoFoco) ultimoFoco.focus();
+}
+$('#m-close').addEventListener('click',cerrarModal);
+$('#overlay').addEventListener('click',e=>{if(e.target.id==='overlay')cerrarModal();});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&$('#overlay').classList.contains('open'))cerrarModal();});
+
+$('#m-order').addEventListener('click',()=>{
+  const dest=$('#m-dest').value.trim(), msg=$('#m-msg').value.trim();
+  $('#mf-dest').classList.toggle('err',!dest); $('#mf-msg').classList.toggle('err',!msg);
+  if(!dest||!msg){toast("Completa el nombre y el mensaje para continuar.");return;}
+  const p=prodActual, ops=$$('#m-opts input:checked').map(i=>i.value);
+  const texto =
+`Hola ZARIA 👋 Quiero hacer un pedido:
+
+🎁 *Producto:* ${p.nombre}
+🏷️ *Categoría:* ${catName(p.categoria)}
+💰 *Precio referencial:* ${fmt(p.precio)} (a confirmar)
+✨ *Personalización:* ${ops.length?ops.join(', '):'Sin opciones adicionales'}
+👤 *Para:* ${dest}
+💌 *Mensaje en la tarjeta:* ${msg}
+
+¿Me confirman disponibilidad y el precio final? ¡Gracias!`;
+  abrirWA(texto);
+});
+
+/* ---------- Armador «Arma tu regalo» ---------- */
+const WA_ICON = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="width:18px;height:18px"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm5.8 14.12c-.25.69-1.43 1.32-1.97 1.37-.5.05-1.13.07-1.82-.11a16.6 16.6 0 0 1-1.65-.61c-2.9-1.25-4.78-4.17-4.93-4.36-.14-.19-1.18-1.57-1.18-3 0-1.43.75-2.13 1.01-2.42.27-.29.58-.36.78-.36h.56c.18 0 .42-.07.66.5.25.6.84 2.06.91 2.21.07.15.12.32.02.51-.1.19-.15.31-.29.48-.15.17-.31.37-.44.5-.15.15-.3.31-.13.6.17.29.76 1.25 1.63 2.03 1.12 1 2.06 1.31 2.35 1.46.29.15.46.12.63-.07.17-.19.73-.85.93-1.14.19-.29.39-.24.66-.15.27.1 1.7.8 1.99.95.29.15.49.22.56.34.07.12.07.7-.18 1.39Z"/></svg>';
+const CLAVE_GUARDADO = "zaria-regalo-v1";
+const PASOS = ["Caja", "Detalles", "Tarjeta", "Resumen"];
+const TODOS = GRUPOS.flatMap(g => g.items);
+const porId = (lista, id) => lista.find(x => x.id === id);
+const maxDe = it => it.max || 5;
+const vacio = () => ({ paso: 1, caja: "", tam: (TAMANOS[1] || TAMANOS[0]).id, items: {}, estilo: "", destino: "", firma: "", mensaje: "", fecha: "", entrega: "", pref: "", cliente: "" });
+let E = vacio();
+try {
+  const g = JSON.parse(localStorage.getItem(CLAVE_GUARDADO) || "null");
+  if (g && typeof g === "object") {
+    E = { ...E, ...g, paso: 1 };
+    if (!porId(CAJAS, E.caja)) E.caja = "";
+    if (!porId(TAMANOS, E.tam)) E.tam = vacio().tam;
+    const its = {};
+    Object.entries(E.items || {}).forEach(([k, v]) => { const it = porId(TODOS, k); if (it && v > 0) its[k] = Math.min(v, maxDe(it)); });
+    E.items = its;
+  }
+} catch (err) { /* sin guardado previo */ }
+const guardar = () => { try { localStorage.setItem(CLAVE_GUARDADO, JSON.stringify(E)); } catch (err) {} };
+const hoyISO = (() => { const d = new Date(); d.setMinutes(d.getMinutes() - d.getTimezoneOffset()); return d.toISOString().slice(0, 10); })();
+$('#fecha').min = hoyISO;
+
+const cajaSel = () => porId(CAJAS, E.caja);
+const tamSel = () => porId(TAMANOS, E.tam);
+const itemsSel = () => Object.entries(E.items).map(([id, q]) => ({ it: porId(TODOS, id), q })).filter(x => x.it && x.q > 0);
+function total() {
+  const c = cajaSel(); if (!c) return itemsSel().reduce((t, x) => t + x.it.precio * x.q, 0);
+  return c.precio + (tamSel() ? tamSel().extra : 0) + itemsSel().reduce((t, x) => t + x.it.precio * x.q, 0);
+}
+const thumb = it => it.img ? `<img src="${it.img}" alt="" loading="lazy">` : `<span>${it.emoji || "🎁"}</span>`;
+
+/* --- Pintar las piezas fijas --- */
+$('#caja-grid').innerHTML = CAJAS.map(c => `
+  <label class="pick"><input type="radio" name="caja" value="${c.id}"><span class="pk"><img src="${c.img}" alt="" loading="lazy"><div><b>${esc(c.nombre)}</b><small>${esc(c.desc)}</small><em>${fmt(c.precio)}</em></div></span></label>`).join("");
+$('#tam-opts').innerHTML = TAMANOS.map(t => `<label><input type="radio" name="tam" value="${t.id}"><span>${esc(t.nombre)}${t.extra ? ` · +${fmt(t.extra)}` : ""}</span></label>`).join("");
+$('#grupos').innerHTML = GRUPOS.map(g => `
+  <div class="grp"><h4>${esc(g.nombre)}</h4>${g.items.map(it => `
+    <div class="item" data-id="${it.id}">
+      <div class="th">${thumb(it)}</div>
+      <div><b>${esc(it.nombre)}</b><small>${esc(it.desc || "")}</small><span class="pr">${fmt(it.precio)}</span></div>
+      <div class="qty"><button type="button" data-id="${it.id}" data-d="-1" aria-label="Quitar uno: ${esc(it.nombre)}">−</button><span class="qn" aria-live="polite">0</span><button type="button" data-id="${it.id}" data-d="1" aria-label="Agregar uno: ${esc(it.nombre)}">+</button></div>
+    </div>`).join("")}</div>`).join("");
+$('#estilo-opts').innerHTML = ESTILOS_TARJETA.map(s => `<label><input type="radio" name="estilo" value="${esc(s)}"><span>${esc(s)}</span></label>`).join("");
+$('#entrega-opts').innerHTML = ENTREGAS.map(s => `<label><input type="radio" name="entrega" value="${esc(s)}"><span>${esc(s)}</span></label>`).join("");
+$('#presets').innerHTML = IDEAS.map((p, i) => `<button type="button" class="chip" data-idea="${i}">${p.emoji} ${esc(p.nombre)}</button>`).join("");
+
+/* --- Sincronizar la pantalla con el estado --- */
+function volcarCampos() {
+  $$('#form input[name="caja"]').forEach(r => r.checked = r.value === E.caja);
+  $$('#form input[name="tam"]').forEach(r => r.checked = r.value === E.tam);
+  $$('#form input[name="estilo"]').forEach(r => r.checked = r.value === E.estilo);
+  $$('#form input[name="entrega"]').forEach(r => r.checked = r.value === E.entrega);
+  ['destino', 'firma', 'mensaje', 'fecha', 'pref', 'cliente'].forEach(k => $('#' + k).value = E[k] || "");
+  $('#count').textContent = `${(E.mensaje || "").length}/220`;
+}
+function pintarItems() {
+  $$('#grupos .item').forEach(row => {
+    const it = porId(TODOS, row.dataset.id), q = E.items[it.id] || 0;
+    row.classList.toggle('on', q > 0);
+    $('.qn', row).textContent = q;
+    $('[data-d="-1"]', row).disabled = q <= 0;
+    $('[data-d="1"]', row).disabled = q >= maxDe(it);
+  });
+}
+function pintarPreview() {
+  const c = cajaSel(), img = $('#pv-img');
+  if (c) { if (img.getAttribute('src') !== c.img) img.src = c.img; img.alt = c.nombre; img.hidden = false; $('#pv-empty').style.display = 'none'; }
+  else { img.hidden = true; $('#pv-empty').style.display = ''; }
+  const sel = itemsSel();
+  $('#pv-chips').innerHTML = sel.map(x => `<span class="ct" title="${esc(x.it.nombre)}">${thumb(x.it)}${x.q > 1 ? `<i>×${x.q}</i>` : ""}</span>`).join("");
+  const filas = [];
+  if (c) filas.push(`<li><span>${esc(c.nombre)} · ${esc(tamSel().nombre)}</span><span>${fmt(c.precio + tamSel().extra)}</span></li>`);
+  sel.forEach(x => filas.push(`<li><span>${x.q} × ${esc(x.it.nombre)}</span><span>${fmt(x.it.precio * x.q)}</span></li>`));
+  $('#pv-list').innerHTML = filas.length ? filas.join("") : `<li class="muted">Aún no hay nada en tu caja.</li>`;
+  const firma = (E.firma || E.cliente || "").trim();
+  $('#pv-card').innerHTML = `<small>${esc(E.estilo || "Tu tarjeta")}</small>
+    <p class="to">Para ${E.destino.trim() ? esc(E.destino.trim()) : "…"}</p>
+    <p class="tx">${E.mensaje.trim() ? esc(E.mensaje.trim()) : "Tu mensaje aparecerá aquí."}</p>
+    ${firma ? `<p class="fr">— ${esc(firma)}</p>` : ""}`;
+}
+function pintarTotales() { const t = fmt(total()); $('#pv-total').textContent = t; $('#wf-total').textContent = t; }
+function refrescar() { pintarItems(); pintarPreview(); pintarTotales(); guardar(); }
+
+/* --- Pasos --- */
+function pintarProgreso() {
+  $('#progress').innerHTML = PASOS.map((n, i) => {
+    const k = i + 1, cls = k === E.paso ? 'now' : k < E.paso ? 'done' : '';
+    return `<li class="${cls}"><button type="button" data-go="${k}" ${k > E.paso ? 'disabled' : ''} ${k === E.paso ? 'aria-current="step"' : ''}><span>${k < E.paso ? '✓' : k}</span><em>${n}</em></button></li>`;
+  }).join("");
+}
+function irPaso(n, desplazar) {
+  E.paso = n;
+  $$('#form .step').forEach(s => s.hidden = Number(s.dataset.step) !== n);
+  pintarProgreso();
+  $('#btn-back').style.visibility = n > 1 ? 'visible' : 'hidden';
+  const nx = $('#btn-next');
+  nx.className = n === 4 ? 'btn btn-wa' : 'btn btn-primary';
+  nx.innerHTML = n === 4 ? `${WA_ICON} Enviar<span class="xl">&nbsp;por WhatsApp</span>` : 'Siguiente →';
+  if (n === 4) pintarResumen();
+  guardar();
+  if (desplazar) $('#form').scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+function validarPaso(n) {
+  let primero = null;
+  const marcar = (id, mal) => { $('#' + id).classList.toggle('err', !!mal); if (mal && !primero) primero = id; };
+  if (n === 1) marcar('f-caja', !E.caja);
+  if (n === 2) marcar('f-items', !itemsSel().length);
+  if (n === 3) {
+    marcar('f-destino', !E.destino.trim());
+    marcar('f-mensaje', !E.mensaje.trim());
+    marcar('f-fecha', E.fecha && E.fecha < hoyISO);
+    marcar('f-cliente', !E.cliente.trim());
+  }
+  if (primero) {
+    const el = $('#' + primero); el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    const c = $('input:not([type=radio]), textarea', el); if (c) c.focus({ preventScroll: true });
+    toast(n === 2 ? "Agrega al menos un detalle a tu caja." : n === 1 ? "Elige una caja para continuar." : "Revisa los campos marcados.");
+    return false;
+  }
+  return true;
+}
+function pintarResumen() {
+  const c = cajaSel(), sel = itemsSel(), firma = (E.firma || E.cliente).trim();
+  const fecha = E.fecha ? E.fecha.split('-').reverse().join('/') : 'Sin fecha definida';
+  $('#resumen').innerHTML = `
+    <div class="rs"><h5>Caja</h5><button type="button" class="linkbtn" data-go="1">Editar</button>
+      <ul><li><span>${esc(c.nombre)} · ${esc(tamSel().nombre)}</span><span>${fmt(c.precio + tamSel().extra)}</span></li></ul></div>
+    <div class="rs"><h5>Detalles</h5><button type="button" class="linkbtn" data-go="2">Editar</button>
+      <ul>${sel.map(x => `<li><span>${x.q} × ${esc(x.it.nombre)}</span><span>${fmt(x.it.precio * x.q)}</span></li>`).join("")}</ul></div>
+    <div class="rs"><h5>Tarjeta</h5><button type="button" class="linkbtn" data-go="3">Editar</button>
+      <div><span class="muted">${esc(E.estilo || "Sin estilo elegido")}</span><br>Para <b>${esc(E.destino.trim())}</b>${firma ? ` · De parte de <b>${esc(firma)}</b>` : ""}<br>“${esc(E.mensaje.trim())}”</div></div>
+    <div class="rs"><h5>Entrega y contacto</h5><button type="button" class="linkbtn" data-go="3">Editar</button>
+      <div>${esc(fecha)} · ${esc(E.entrega || "Entrega por definir")}<br><span class="muted">Pedido a nombre de ${esc(E.cliente.trim())}</span>${E.pref.trim() ? `<br><span class="muted">Preferencias: ${esc(E.pref.trim())}</span>` : ""}</div></div>
+    <div class="rs tot"><span>Total estimado</span><b>${fmt(total())}</b></div>`;
+}
+function enviar() {
+  for (const k of [1, 2, 3]) { if (!validarPaso(k)) { irPaso(k, false); validarPaso(k); return; } }
+  const c = cajaSel(), sel = itemsSel(), firma = (E.firma || E.cliente).trim();
+  const fecha = E.fecha ? E.fecha.split('-').reverse().join('/') : 'Sin fecha definida';
+  const notas = [...new Set(sel.map(x => x.it.nota).filter(Boolean))];
+  const texto =
+`Hola ZARIA 👋 Quiero armar este regalo:
+
+🙋 *Mi nombre:* ${E.cliente.trim()}
+🎁 *Caja:* ${c.nombre} (${tamSel().nombre}) — ${fmt(c.precio + tamSel().extra)}
+✨ *Detalles:*
+${sel.map(x => `  • ${x.q} × ${x.it.nombre} — ${fmt(x.it.precio * x.q)}`).join("\n")}
+💰 *Total estimado:* ${fmt(total())} (precios de ejemplo, a confirmar)
+
+💌 *Tarjeta${E.estilo ? " (" + E.estilo + ")" : ""}*
+👤 *Para:* ${E.destino.trim()}
+✍️ *De parte de:* ${firma}
+📝 *Mensaje:* "${E.mensaje.trim()}"
+
+📅 *Fecha de entrega:* ${fecha}
+🚚 *Entrega:* ${E.entrega || "Por definir"}
+💭 *Preferencias:* ${E.pref.trim() || "Ninguna"}${notas.length ? "\n📎 *Notas:* " + notas.join(". ") : ""}
+
+¿Me confirman disponibilidad y el precio final? ¡Gracias!`;
+  abrirWA(texto);
+}
+
+/* --- Eventos --- */
+$('#caja-grid').addEventListener('change', e => { E.caja = e.target.value; $('#f-caja').classList.remove('err'); refrescar(); });
+$('#tam-opts').addEventListener('change', e => { E.tam = e.target.value; refrescar(); });
+$('#estilo-opts').addEventListener('change', e => { E.estilo = e.target.value; refrescar(); });
+$('#entrega-opts').addEventListener('change', e => { E.entrega = e.target.value; guardar(); });
+$('#grupos').addEventListener('click', e => {
+  const b = e.target.closest('[data-d]'); if (!b) return;
+  const it = porId(TODOS, b.dataset.id), q = Math.max(0, Math.min(maxDe(it), (E.items[it.id] || 0) + Number(b.dataset.d)));
+  if (q) E.items[it.id] = q; else delete E.items[it.id];
+  $('#f-items').classList.remove('err'); refrescar();
+});
+['destino', 'firma', 'mensaje', 'fecha', 'pref', 'cliente'].forEach(k => $('#' + k).addEventListener('input', e => {
+  E[k] = e.target.value; if (k === 'mensaje') $('#count').textContent = `${e.target.value.length}/220`;
+  const f = $('#f-' + k); if (f) f.classList.remove('err');
+  refrescar();
+}));
+$('#btn-next').addEventListener('click', () => { if (!validarPaso(E.paso)) return; if (E.paso < 4) irPaso(E.paso + 1, true); else enviar(); });
+$('#btn-back').addEventListener('click', () => { if (E.paso > 1) irPaso(E.paso - 1, true); });
+$('#form').addEventListener('submit', e => { e.preventDefault(); $('#btn-next').click(); });
+$('#form').addEventListener('click', e => { const b = e.target.closest('[data-go]'); if (b && !b.disabled) irPaso(Number(b.dataset.go), true); });
+$('#presets').addEventListener('click', e => {
+  const b = e.target.closest('[data-idea]'); if (!b) return;
+  const p = IDEAS[Number(b.dataset.idea)];
+  Object.assign(E, { caja: p.caja, tam: p.tam, estilo: p.estilo, items: { ...p.items } });
+  volcarCampos(); refrescar(); irPaso(2, true);
+  toast(`Idea «${p.nombre}» lista. Cámbiala a tu gusto.`);
+});
+$('#reset').addEventListener('click', () => { E = vacio(); volcarCampos(); refrescar(); irPaso(1, false); toast("Empezamos de nuevo."); });
+/* Botones que llevan al armador con algo ya elegido (p. ej. «Tarjeta QR») */
+$$('[data-goto-custom]').forEach(b => b.addEventListener('click', () => {
+  if (!E.caja) E.caja = CAJAS[0].id;
+  if (porId(TODOS, 'qr')) E.items.qr = 1;
+  volcarCampos(); refrescar(); irPaso(2, false);
+  $('#personaliza').scrollIntoView({ behavior: 'smooth' });
+}));
+/* Oculta el botón flotante de WhatsApp mientras se arma el regalo (ya hay un botón de envío) */
+new IntersectionObserver(es => es.forEach(en => document.body.classList.toggle('in-builder', en.isIntersecting)), { threshold: 0.05 }).observe($('#form'));
+
+volcarCampos(); refrescar(); irPaso(1, false);
+
+/* ---------- Contacto: atención y redes ---------- */
+$('#info').innerHTML = ATENCION.map(a=>`<li><span>${a.icono}</span><span>${esc(a.texto)}</span></li>`).join('');
+$('#socials').innerHTML = REDES.map(r=> r.url
+  ? `<a class="soc" href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.nombre)} ↗</a>`
+  : `<button class="soc off" type="button" data-off="${esc(r.nombre)}">${esc(r.nombre)} · próximamente</button>`).join('');
+$$('[data-off]').forEach(b=>b.addEventListener('click',()=>toast(`Aún no se configuró ${b.dataset.off}. Edita REDES en el código.`)));
+$('#year').textContent = new Date().getFullYear();
+
+/* ---------- Inicio ---------- */
+pintarFiltros(); pintarCatalogo();
+</script>
+</body>
+</html>
